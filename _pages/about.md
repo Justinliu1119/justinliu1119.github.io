@@ -134,7 +134,7 @@ To this end, I study predictive world models for reasoning under partial observa
 </div>
 
 <div class="pub">
-  <div class="pub-media fill-frame"><img src="{{ '/images/qma_fig1_overview.png' | relative_url }}" alt="Figure 1 from the paper: QMAS overview with the world model predicting global state and uncertainty for the motion and communication policy" loading="lazy"></div>
+  <div class="pub-media fill-frame"><img src="{{ '/images/qma_fig2_patrol.png' | relative_url }}" alt="Figure 2 from the paper: visibility in the multi-robot patrolling scenario, with one agent seeing its own surroundings directly and a teammate's area through communication" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</p>
     <p class="pub-authors">Anthony Goeckner, <strong>Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
