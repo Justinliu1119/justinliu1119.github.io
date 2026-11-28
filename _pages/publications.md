@@ -112,7 +112,7 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 <article class="pl-item"><div class="pl-head"><p class="pl-title">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</p><span class="pl-tag">In submission</span></div>
 <p class="pl-authors">Anthony Goeckner, <strong>Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
 </article>
-<article class="pl-item"><div class="pl-head"><p class="pl-title">Adaptive Online Pricing for Arrow–Debreu Markets</p><span class="pl-tag">In preparation</span></div>
+<article class="pl-item"><div class="pl-head"><p class="pl-title">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</p><span class="pl-tag">In preparation</span></div>
 <p class="pl-authors">Guangyuan Yuan, <strong>Yao Liu</strong>, Jiawen Yang, Yang Zhan, Caihua Chen, Yinyu Ye</p>
 </article>
 <article class="pl-item"><div class="pl-head"><p class="pl-title">Visualization of Wildfire Spread and Smoke Using Unreal Engine</p><span class="pl-tag">In preparation</span></div>

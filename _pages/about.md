@@ -202,12 +202,12 @@ To this end, I study predictive world models for reasoning under partial observa
 </div>
 
 <div class="pub">
-  <div class="pub-media"><img src="{{ '/images/Arrow_Debreu.png' | relative_url }}" alt="Adaptive online Arrow-Debreu markets" loading="lazy"></div>
+  <div class="pub-media fill-frame"><img src="{{ '/images/online_ad_fig2.png' | relative_url }}" alt="Figure 2 from the paper: expected price error and constraint violation of SAA and IR versus horizon T" loading="lazy"></div>
   <div class="pub-body">
-    <p class="pub-title">Adaptive Online Pricing for Arrow–Debreu Markets</p>
+    <p class="pub-title">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</p>
     <p class="pub-authors">Guangyuan Yuan, <strong>Yao Liu</strong>, Jiawen Yang, Yang Zhan, Caihua Chen, Yinyu Ye</p>
     <p class="pub-meta"><span class="pub-venue status">In preparation</span></p>
-    <p class="pub-summary">Online algorithms that compute Arrow–Debreu equilibrium prices as agents arrive with incomplete information, with <i>O</i>(log <i>n</i>) regret and <i>O</i>(1) constraint violation.</p>
+    <p class="pub-summary">How should a platform price an exchange market when users arrive one at a time? Per-Arrival Tâtonnement updates prices from each user's excess demand alone and matches the minimax-optimal Θ(1/√<i>T</i>) price error. Accurate prices alone do not clear the market, so an inventory-feedback method cuts constraint violation from <i>O</i>(√<i>T</i>) to <i>O</i>(log <i>T</i>) with <i>O</i>(log <i>T</i>) regret.</p>
   </div>
 </div>
 
