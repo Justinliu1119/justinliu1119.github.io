@@ -205,11 +205,11 @@ To this end, I study predictive world models for reasoning under partial observa
   <div class="pub-media fill-frame"><img src="{{ '/images/online_ad_fig2.png' | relative_url }}" alt="Figure 2 from the paper: expected price error and constraint violation of SAA and IR versus horizon T" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p>
-    <p class="pub-authors">Guangyuan Yuan, <strong>Yao Liu</strong>, Jiawen Yang, Yang Zhan, Caihua Chen, Yinyu Ye</p>
+    <p class="pub-authors">Guangyuan Yuan, Jiawen Yang, <strong>Yao Liu</strong>, Caihua Chen, Yang Zhan, Yinyu Ye</p>
     <p class="pub-meta"><span class="pub-venue status">SSRN preprint, 2026</span><span class="sep">|</span><a href="https://ssrn.com/abstract=7724299">Paper</a><span class="sep">|</span><a href="#yuan2026onlinead" class="bib-toggle" aria-expanded="false" aria-controls="yuan2026onlinead">BibTeX</a></p>
     <pre class="bibtex" id="yuan2026onlinead" hidden>@misc{yuan2026onlinead,
   title         = {The Online Arrow--Debreu Model: Minimax-Optimal Price Learning via Per-Arrival T{\^a}tonnement---and Beyond},
-  author        = {Guangyuan Yuan and Yao Liu and Jiawen Yang and Yang Zhan and Caihua Chen and Yinyu Ye},
+  author        = {Guangyuan Yuan and Jiawen Yang and Yao Liu and Caihua Chen and Yang Zhan and Yinyu Ye},
   year          = {2026},
   howpublished  = {SSRN preprint},
   url           = {https://ssrn.com/abstract=7724299}

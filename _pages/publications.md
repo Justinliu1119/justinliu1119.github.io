@@ -53,11 +53,11 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 }</pre>
 </article>
 <article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p><span class="pl-tag">SSRN 2026</span></div>
-<p class="pl-authors">Guangyuan Yuan, <strong>Yao Liu</strong>, Jiawen Yang, Yang Zhan, Caihua Chen, Yinyu Ye</p>
+<p class="pl-authors">Guangyuan Yuan, Jiawen Yang, <strong>Yao Liu</strong>, Caihua Chen, Yang Zhan, Yinyu Ye</p>
 <p class="pl-links"><a href="https://ssrn.com/abstract=7724299">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="yuan2026onlinead" hidden>@misc{yuan2026onlinead,
   title         = {The Online Arrow--Debreu Model: Minimax-Optimal Price Learning via Per-Arrival T{\^a}tonnement---and Beyond},
-  author        = {Guangyuan Yuan and Yao Liu and Jiawen Yang and Yang Zhan and Caihua Chen and Yinyu Ye},
+  author        = {Guangyuan Yuan and Jiawen Yang and Yao Liu and Caihua Chen and Yang Zhan and Yinyu Ye},
   year          = {2026},
   howpublished  = {SSRN preprint},
   url           = {https://ssrn.com/abstract=7724299}
