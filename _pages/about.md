@@ -202,7 +202,7 @@ To this end, I study predictive world models for reasoning under partial observa
 </div>
 
 <div class="pub" data-href="https://ssrn.com/abstract=7724299">
-  <div class="pub-media fill-frame"><img src="{{ '/images/online_ad_fig2.png' | relative_url }}" alt="Figure 2 from the paper: expected price error and constraint violation of SAA and IR versus horizon T" loading="lazy"></div>
+  <div class="pub-media fill-frame"><img src="{{ '/images/online_ad_schematic.png' | relative_url }}" alt="Schematic of the online Arrow–Debreu model: users arrive one at a time, the platform posts a price, observes the trade, and updates the price by Per-Arrival Tâtonnement; applications include compute pools, peer-to-peer energy, and crypto exchanges" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p>
     <p class="pub-authors">Guangyuan Yuan, Jiawen Yang, <strong>Yao Liu</strong>, Caihua Chen, Yang Zhan, Yinyu Ye</p>
