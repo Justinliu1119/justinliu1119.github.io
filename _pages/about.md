@@ -214,7 +214,7 @@ To this end, I study predictive world models for reasoning under partial observa
   howpublished  = {SSRN preprint},
   url           = {https://ssrn.com/abstract=7724299}
 }</pre>
-    <p class="pub-summary">How should a platform price an exchange market when users arrive one at a time? Per-Arrival Tâtonnement updates prices from each user's excess demand alone and matches the minimax-optimal Θ(1/√<i>T</i>) price error. Accurate prices alone do not clear the market, so an inventory-feedback method cuts constraint violation from <i>O</i>(√<i>T</i>) to <i>O</i>(log <i>T</i>) with <i>O</i>(log <i>T</i>) regret.</p>
+    <p class="pub-summary">Online learning for exchange markets in which every participant both supplies and buys, as in shared computing pools, peer-to-peer energy trading among prosumers, and decentralized crypto exchanges. Users arrive one at a time from an unknown distribution, and Per-Arrival Tâtonnement learns the equilibrium from each user's realized trade alone, reaching the minimax-optimal Θ(1/√<i>T</i>) rate. Learning alone does not clear the market, so an inventory-feedback algorithm cuts constraint violation to <i>O</i>(log <i>T</i>) while keeping <i>O</i>(log <i>T</i>) regret.</p>
   </div>
 </div>
 
