@@ -134,12 +134,12 @@ To this end, I study predictive world models for reasoning under partial observa
 </div>
 
 <div class="pub">
-  <div class="pub-media"><img src="{{ '/images/QMAS.png' | relative_url }}" alt="Quiet multi-agent system" loading="lazy"></div>
+  <div class="pub-media fill-frame"><img src="{{ '/images/qma_fig1_overview.png' | relative_url }}" alt="Figure 1 from the paper: QMAS overview with the world model predicting global state and uncertainty for the motion and communication policy" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</p>
     <p class="pub-authors">Anthony Goeckner, <strong>Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
     <p class="pub-meta"><span class="pub-venue status">In submission</span></p>
-    <p class="pub-summary">A conditional diffusion model infers global state from local views, and its uncertainty decides when robots need to communicate. The predictions guide MARL policies on NASA ISRU-style exploration and transport tasks.</p>
+    <p class="pub-summary">Robots that coordinate while staying mostly silent. Each agent runs a diffusion world model that predicts the global state from sparse local observations and messages, and its ensemble uncertainty decides when to ask teammates for information. In multi-robot patrolling, learned strategies use fewer than 50 requests per episode yet match or beat the MAGEC baseline at about 600.</p>
   </div>
 </div>
 
