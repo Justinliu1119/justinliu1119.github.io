@@ -201,12 +201,19 @@ To this end, I study predictive world models for reasoning under partial observa
   </div>
 </div>
 
-<div class="pub">
+<div class="pub" data-href="https://ssrn.com/abstract=7724299">
   <div class="pub-media fill-frame"><img src="{{ '/images/online_ad_fig2.png' | relative_url }}" alt="Figure 2 from the paper: expected price error and constraint violation of SAA and IR versus horizon T" loading="lazy"></div>
   <div class="pub-body">
-    <p class="pub-title">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</p>
+    <p class="pub-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p>
     <p class="pub-authors">Guangyuan Yuan, <strong>Yao Liu</strong>, Jiawen Yang, Yang Zhan, Caihua Chen, Yinyu Ye</p>
-    <p class="pub-meta"><span class="pub-venue status">In preparation</span></p>
+    <p class="pub-meta"><span class="pub-venue status">SSRN preprint, 2026</span><span class="sep">|</span><a href="https://ssrn.com/abstract=7724299">Paper</a><span class="sep">|</span><a href="#yuan2026onlinead" class="bib-toggle" aria-expanded="false" aria-controls="yuan2026onlinead">BibTeX</a></p>
+    <pre class="bibtex" id="yuan2026onlinead" hidden>@misc{yuan2026onlinead,
+  title         = {The Online Arrow--Debreu Model: Minimax-Optimal Price Learning via Per-Arrival T{\^a}tonnement---and Beyond},
+  author        = {Guangyuan Yuan and Yao Liu and Jiawen Yang and Yang Zhan and Caihua Chen and Yinyu Ye},
+  year          = {2026},
+  howpublished  = {SSRN preprint},
+  url           = {https://ssrn.com/abstract=7724299}
+}</pre>
     <p class="pub-summary">How should a platform price an exchange market when users arrive one at a time? Per-Arrival Tâtonnement updates prices from each user's excess demand alone and matches the minimax-optimal Θ(1/√<i>T</i>) price error. Accurate prices alone do not clear the market, so an inventory-feedback method cuts constraint violation from <i>O</i>(√<i>T</i>) to <i>O</i>(log <i>T</i>) with <i>O</i>(log <i>T</i>) regret.</p>
   </div>
 </div>
