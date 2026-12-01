@@ -143,6 +143,23 @@ To this end, I study predictive world models for reasoning under partial observa
   </div>
 </div>
 
+<div class="pub" data-href="https://ssrn.com/abstract=7724299">
+  <div class="pub-media fill-frame"><img src="{{ '/images/online_ad_market.png' | relative_url }}" alt="Online Arrow–Debreu model: users arrive one by one and trade goods at posted prices; Per-Arrival Tâtonnement raises prices of over-demanded goods, and in a small simulated 3-good market the prices settle at their equilibrium values" loading="lazy"></div>
+  <div class="pub-body">
+    <p class="pub-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p>
+    <p class="pub-authors">Guangyuan Yuan, Jiawen Yang, <strong>Yao Liu</strong>, Caihua Chen, Yang Zhan, Yinyu Ye</p>
+    <p class="pub-meta"><span class="pub-venue status">SSRN preprint, 2026</span><span class="sep">|</span><a href="https://ssrn.com/abstract=7724299">Paper</a><span class="sep">|</span><a href="#yuan2026onlinead" class="bib-toggle" aria-expanded="false" aria-controls="yuan2026onlinead">BibTeX</a></p>
+    <pre class="bibtex" id="yuan2026onlinead" hidden>@misc{yuan2026onlinead,
+  title         = {The Online Arrow--Debreu Model: Minimax-Optimal Price Learning via Per-Arrival T{\^a}tonnement---and Beyond},
+  author        = {Guangyuan Yuan and Jiawen Yang and Yao Liu and Caihua Chen and Yang Zhan and Yinyu Ye},
+  year          = {2026},
+  howpublished  = {SSRN preprint},
+  url           = {https://ssrn.com/abstract=7724299}
+}</pre>
+    <p class="pub-summary">Online learning for exchange markets in which every participant both supplies and buys, as in shared computing pools, peer-to-peer energy trading among prosumers, and decentralized crypto exchanges. Users arrive one at a time from an unknown distribution, and Per-Arrival Tâtonnement learns the equilibrium from each user's realized trade alone, reaching the minimax-optimal Θ(1/√<i>T</i>) rate. Learning alone does not clear the market, so an inventory-feedback algorithm cuts constraint violation to <i>O</i>(log <i>T</i>) while keeping <i>O</i>(log <i>T</i>) regret.</p>
+  </div>
+</div>
+
 <div class="pub" data-href="https://dl.acm.org/doi/10.1145/3716368.3735230">
   <div class="pub-media"><img src="{{ '/images/distributed_paper_figs.png' | relative_url }}" alt="Figures 1 and 2 from the paper: secure distributed inference and dual redundancy" loading="lazy"></div>
   <div class="pub-body">
@@ -198,23 +215,6 @@ To this end, I study predictive world models for reasoning under partial observa
   url           = {https://arxiv.org/abs/2603.27422}
 }</pre>
     <p class="pub-summary">Multi-buoy TDoA measurements are fused with an adaptively tuned Kalman filter to track a submersible through communication loss. Filtered tracks yield a search heatmap, with meter-level accuracy in simulation.</p>
-  </div>
-</div>
-
-<div class="pub" data-href="https://ssrn.com/abstract=7724299">
-  <div class="pub-media fill-frame"><img src="{{ '/images/online_ad_loop.png' | relative_url }}" alt="Schematic of the online Arrow–Debreu model: users arrive one at a time, the platform posts a price, observes the trade, and updates the price by Per-Arrival Tâtonnement" loading="lazy"></div>
-  <div class="pub-body">
-    <p class="pub-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p>
-    <p class="pub-authors">Guangyuan Yuan, Jiawen Yang, <strong>Yao Liu</strong>, Caihua Chen, Yang Zhan, Yinyu Ye</p>
-    <p class="pub-meta"><span class="pub-venue status">SSRN preprint, 2026</span><span class="sep">|</span><a href="https://ssrn.com/abstract=7724299">Paper</a><span class="sep">|</span><a href="#yuan2026onlinead" class="bib-toggle" aria-expanded="false" aria-controls="yuan2026onlinead">BibTeX</a></p>
-    <pre class="bibtex" id="yuan2026onlinead" hidden>@misc{yuan2026onlinead,
-  title         = {The Online Arrow--Debreu Model: Minimax-Optimal Price Learning via Per-Arrival T{\^a}tonnement---and Beyond},
-  author        = {Guangyuan Yuan and Jiawen Yang and Yao Liu and Caihua Chen and Yang Zhan and Yinyu Ye},
-  year          = {2026},
-  howpublished  = {SSRN preprint},
-  url           = {https://ssrn.com/abstract=7724299}
-}</pre>
-    <p class="pub-summary">Online learning for exchange markets in which every participant both supplies and buys, as in shared computing pools, peer-to-peer energy trading among prosumers, and decentralized crypto exchanges. Users arrive one at a time from an unknown distribution, and Per-Arrival Tâtonnement learns the equilibrium from each user's realized trade alone, reaching the minimax-optimal Θ(1/√<i>T</i>) rate. Learning alone does not clear the market, so an inventory-feedback algorithm cuts constraint violation to <i>O</i>(log <i>T</i>) while keeping <i>O</i>(log <i>T</i>) regret.</p>
   </div>
 </div>
 
