@@ -619,3 +619,7 @@ details.pub-authors[open] summary { display: none; }
 
 /* Figure fills the frame edge to edge; the frame size is unchanged */
 .pub-media.fill-frame img { top: 0; left: 0; width: 100%; height: 100%; }
+
+/* Visitor map (MapMyVisitors) at the bottom of the sidebar */
+.visitor-map { margin-top: 1.2em; max-width: 220px; }
+.visitor-map img, .visitor-map canvas, .visitor-map svg { max-width: 100%; height: auto; }
