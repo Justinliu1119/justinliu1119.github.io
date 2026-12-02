@@ -264,3 +264,7 @@ document.addEventListener('click', function (e) {
   t.setAttribute('aria-expanded', String(!pre.hidden));
 });
 </script>
+
+<div class="visitor-map" aria-label="Visitor map">
+  <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=3D8lyhL3bZ3auAAiAne3xmPpj9IsSSmznFS235dg7Ac&cl=ffffff&w=a"></script>
+</div>
