@@ -111,7 +111,7 @@ To this end, I study predictive world models for reasoning under partial observa
   primaryClass  = {cs.AI},
   url           = {https://arxiv.org/abs/2510.12985}
 }</pre>
-    <p class="pub-summary">SENTINEL specifies safety requirements for embodied LLM agents in temporal logic and checks them at the semantic, plan, and trajectory levels. Verification in VirtualHome and AI2-THOR flags unsafe states, ordering violations, and timed hazards with interpretable counterexamples.</p>
+    <p class="pub-summary">A temporal-logic framework for evaluating embodied LLM agents at the semantic, plan, and trajectory levels, detecting safety violations with interpretable counterexamples in VirtualHome and AI2-THOR.</p>
   </div>
 </div>
 
@@ -149,7 +149,7 @@ To this end, I study predictive world models for reasoning under partial observa
   primaryClass  = {cs.MA},
   url           = {https://arxiv.org/abs/2612.35942}
 }</pre>
-    <p class="pub-summary">Robots that coordinate while staying mostly silent. Each agent runs a diffusion world model that predicts the global state from sparse local observations and messages, and its ensemble uncertainty decides when to ask teammates for information. In multi-robot patrolling, learned strategies use fewer than 50 requests per episode yet match or beat the MAGEC baseline at about 600.</p>
+    <p class="pub-summary">Diffusion world models and ensemble uncertainty guide selective communication among robots. In multi-robot patrolling, the approach matches or exceeds MAGEC performance with fewer than 50 requests per episode versus about 600 for MAGEC.</p>
   </div>
 </div>
 
@@ -166,7 +166,7 @@ To this end, I study predictive world models for reasoning under partial observa
   howpublished  = {SSRN preprint},
   url           = {https://ssrn.com/abstract=7724299}
 }</pre>
-    <p class="pub-summary">Online learning for exchange markets in which every participant both supplies and buys, as in shared computing pools, peer-to-peer energy trading among prosumers, and decentralized crypto exchanges. Users arrive one at a time from an unknown distribution, and Per-Arrival Tâtonnement learns the equilibrium from each user's realized trade alone, reaching the minimax-optimal Θ(1/√<i>T</i>) rate. Learning alone does not clear the market, so an inventory-feedback algorithm cuts constraint violation to <i>O</i>(log <i>T</i>) while keeping <i>O</i>(log <i>T</i>) regret.</p>
+    <p class="pub-summary">Per-Arrival Tâtonnement learns equilibrium prices in online exchange markets from realized trades at the minimax-optimal Θ(1/√<i>T</i>) rate. Inventory feedback achieves <i>O</i>(log <i>T</i>) regret and constraint violation.</p>
   </div>
 </div>
 
@@ -186,7 +186,7 @@ To this end, I study predictive world models for reasoning under partial observa
   year      = {2025},
   doi       = {10.1145/3716368.3735230}
 }</pre>
-    <p class="pub-summary">A low-cost defense for LLM inference split across edge devices. Each device also computes a small, randomly chosen set of redundant activations, and the next layer flags any mismatch. We derive how many inferences detection takes and validate it on GPT-2 Small: with 10% overhead and 4 of 8 devices in a layer compromised, all malicious devices are identified in 39.42 inferences on average.</p>
+    <p class="pub-summary">Random redundant activations detect Byzantine faults in distributed LLM inference. On GPT-2 Small, all four compromised devices out of eight are identified in 39.42 inferences on average with 10% overhead.</p>
   </div>
 </div>
 
@@ -205,7 +205,7 @@ To this end, I study predictive world models for reasoning under partial observa
   year      = {2024},
   doi       = {10.1109/SiPS62058.2024.00028}
 }</pre>
-    <p class="pub-summary">Can detectors skip rolling-shutter correction? We built a dataset of 21,258 frames, in paired global- and rolling-shutter images, from Unreal Engine 5 and real scenes in downtown Los Angeles. YOLOv8 fine-tuned on rolling-shutter images nearly matches global-shutter performance at IoU 0.5, and adding synthetic data to the small real set improves recall by 53.1% and mAP@0.5 by 30.3% on real rolling-shutter data.</p>
+    <p class="pub-summary">A 21,258-frame dataset for pedestrian detection across global and rolling shutters. YOLOv8 fine-tuned on rolling-shutter images nearly matches global-shutter performance at IoU 0.5; adding synthetic data to real training data improves real rolling-shutter recall by 53.1% and mAP@0.5 by 30.3%.</p>
   </div>
 </div>
 

@@ -435,14 +435,17 @@ details.pub-authors[open] summary { display: none; }
 /* Sidebar email shown as plain text */
 .author__email { white-space: normal; word-break: break-word; }
 
-/* Quiet blue-tinted hover and focus treatment for publication rows */
+/* Publication hover: restore the original lift, blue gradient and shadow. */
 .pub {
-  border-radius: 10px;
-  transition: background 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 14px;
+  transition: background 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
 }
 .pub:hover, .pub:focus-within {
-  background: #f5f8fb;
-  box-shadow: 0 3px 12px rgba(30, 58, 82, 0.08);
+  background: linear-gradient(180deg, #ffffff 0%, #f3f6fa 100%);
+  box-shadow: 0 10px 24px rgba(30, 58, 82, 0.14), 0 2px 8px rgba(30, 58, 82, 0.08);
+}
+.pub:hover {
+  transform: translateY(-2px);
 }
 .pub[data-href] { cursor: pointer; }
 .pub-title a, .pub-title a:visited { color: inherit; text-decoration: none; }
