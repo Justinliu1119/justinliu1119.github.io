@@ -246,7 +246,7 @@ To this end, I study predictive world models for reasoning under partial observa
 ## Service &amp; Teaching
 
 <ul class="plain-list labeled">
-  <li><strong>Conference Reviewer:</strong> CoRL 2026, IEEE IV 2026</li>
+  <li><strong>Conference Reviewer:</strong> AAMAS 2027, CoRL 2026, IEEE IV 2026</li>
   <li><strong>Course Producer:</strong> <a href="https://catalogue.usc.edu/preview_course_nopop.php?catoid=18&amp;coid=283518">EE 202 Linear Circuits</a>, USC<span class="yr">, Fall 2023 – Spring 2025</span></li>
   <li><strong>Grader:</strong> <a href="https://catalogue.usc.edu/preview_course_nopop.php?catoid=21&amp;coid=330673">EE 301 Linear Systems</a> and MATH 245, USC<span class="yr">, Fall 2024</span></li>
 </ul>
