@@ -12,6 +12,19 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 <section class="pl-group">
 <h2 class="pl-year">2026</h2>
 <div class="pl-items">
+<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2612.35942">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</a></p><span class="pl-tag">arXiv 2026</span></div>
+<p class="pl-authors">Anthony Goeckner, <strong>Justin Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
+<p class="pl-links"><a href="https://arxiv.org/abs/2612.35942">paper</a><span class="pl-sep">/</span><a href="https://arxiv.org/html/2612.35942v1">html</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
+<pre class="bibtex" id="goeckner2026qmas" hidden>@misc{goeckner2026qmas,
+  title         = {Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications},
+  author        = {Anthony Goeckner and Justin Yao Liu and Zhian Ruan and Alessandro Pinto and Qi Zhu},
+  year          = {2026},
+  eprint        = {2612.35942},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.MA},
+  url           = {https://arxiv.org/abs/2612.35942}
+}</pre>
+</article>
 <article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2606.21148">Pose-Agnostic Robotic Functional Grasping via Observation–Action Canonicalization</a></p><span class="pl-tag">arXiv 2026</span></div>
 <p class="pl-authors">Le Qiu, Cole Harrison, Jiankai Sun, <strong>Yao Liu</strong>, Suning Huang, Qianzhong Chen, Yang You, Marco Pavone</p>
 <p class="pl-links"><a href="https://arxiv.org/abs/2606.21148">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
@@ -120,9 +133,6 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 <section class="pl-group">
 <h2 class="pl-year">In progress</h2>
 <div class="pl-items">
-<article class="pl-item"><div class="pl-head"><p class="pl-title">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</p><span class="pl-tag">In submission</span></div>
-<p class="pl-authors">Anthony Goeckner, <strong>Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
-</article>
 <article class="pl-item"><div class="pl-head"><p class="pl-title">Visualization of Wildfire Spread and Smoke Using Unreal Engine</p><span class="pl-tag">In preparation</span></div>
 <p class="pl-authors"><strong>Yao Liu</strong>, Bryan Shaddy, Assad Oberai, Peter Beerel</p>
 </article>

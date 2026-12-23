@@ -53,6 +53,7 @@ To this end, I study predictive world models for reasoning under partial observa
 
 <div class="news-box" tabindex="0" aria-label="News (scrollable)">
 <ul class="dated-list news-list">
+  <li><span class="date">Dec 2026</span><span class="item"><em>Quiet Multi-Agent Systems (QMAS)</em> released on <a href="https://arxiv.org/abs/2612.35942">arXiv</a>.</span></li>
   <li class="news-hot"><span class="date">Sep 2026</span><span class="item"><strong>SENTINEL</strong> is accepted to <a href="https://neurips.cc/">NeurIPS 2026</a>! 🎉</span></li>
   <li><span class="date">Aug 2026</span><span class="item">Started my Ph.D. in EECS at UC Berkeley.</span></li>
   <li><span class="date">Dec 2025</span><span class="item"><em>DISPATCH</em> released on <a href="https://arxiv.org/abs/2511.17915">arXiv</a>.</span></li>
@@ -133,12 +134,21 @@ To this end, I study predictive world models for reasoning under partial observa
   </div>
 </div>
 
-<div class="pub">
+<div class="pub" data-href="https://arxiv.org/abs/2612.35942">
   <div class="pub-media fill-frame"><img src="{{ '/images/qma_fig2_patrol.png' | relative_url }}" alt="Figure 2 from the paper: visibility in the multi-robot patrolling scenario, with one agent seeing its own surroundings directly and a teammate's area through communication" loading="lazy"></div>
   <div class="pub-body">
-    <p class="pub-title">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</p>
-    <p class="pub-authors">Anthony Goeckner, <strong>Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
-    <p class="pub-meta"><span class="pub-venue status">In submission</span></p>
+    <p class="pub-title"><a href="https://arxiv.org/abs/2612.35942">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</a></p>
+    <p class="pub-authors">Anthony Goeckner, <strong>Justin Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
+    <p class="pub-meta"><span class="pub-venue status">arXiv preprint, 2026</span><span class="sep">|</span><a href="https://arxiv.org/abs/2612.35942">Paper</a><span class="sep">|</span><a href="https://arxiv.org/html/2612.35942v1">HTML</a><span class="sep">|</span><a href="#goeckner2026qmas" class="bib-toggle" aria-expanded="false" aria-controls="goeckner2026qmas">BibTeX</a></p>
+    <pre class="bibtex" id="goeckner2026qmas" hidden>@misc{goeckner2026qmas,
+  title         = {Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications},
+  author        = {Anthony Goeckner and Justin Yao Liu and Zhian Ruan and Alessandro Pinto and Qi Zhu},
+  year          = {2026},
+  eprint        = {2612.35942},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.MA},
+  url           = {https://arxiv.org/abs/2612.35942}
+}</pre>
     <p class="pub-summary">Robots that coordinate while staying mostly silent. Each agent runs a diffusion world model that predicts the global state from sparse local observations and messages, and its ensemble uncertainty decides when to ask teammates for information. In multi-robot patrolling, learned strategies use fewer than 50 requests per episode yet match or beat the MAGEC baseline at about 600.</p>
   </div>
 </div>
