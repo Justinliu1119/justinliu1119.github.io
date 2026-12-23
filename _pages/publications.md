@@ -14,7 +14,7 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 <div class="pl-items">
 <article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2612.35942">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</a></p><span class="pl-tag">arXiv 2026</span></div>
 <p class="pl-authors">Anthony Goeckner, <strong>Justin Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
-<p class="pl-links"><a href="https://arxiv.org/abs/2612.35942">paper</a><span class="pl-sep">/</span><a href="https://arxiv.org/html/2612.35942v1">html</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
+<p class="pl-links"><a href="https://arxiv.org/abs/2612.35942">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="goeckner2026qmas" hidden>@misc{goeckner2026qmas,
   title         = {Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications},
   author        = {Anthony Goeckner and Justin Yao Liu and Zhian Ruan and Alessandro Pinto and Qi Zhu},
@@ -52,7 +52,7 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
   url           = {https://arxiv.org/abs/2510.12985}
 }</pre>
 </article>
-<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2603.27422">Predictive Modeling in AUV Navigation: A Perspective from Kalman Filtering</a></p><span class="pl-tag">Submitted, IEEE IV 2026</span></div>
+<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2603.27422">Predictive Modeling in AUV Navigation: A Perspective from Kalman Filtering</a></p><span class="pl-tag">arXiv 2026</span></div>
 <p class="pl-authors">Zizhan Tang*, <strong>Yao Liu*</strong>, Jiexi Liu</p>
 <p class="pl-links"><a href="https://arxiv.org/abs/2603.27422">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="tang2026auv" hidden>@misc{tang2026auv,
