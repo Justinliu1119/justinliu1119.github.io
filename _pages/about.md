@@ -28,7 +28,7 @@ I am a first-year Ph.D. student in [Electrical Engineering and Computer Sciences
 
 <div class="intro" markdown="1">
 
-My research aims to advance physical intelligence by combining deep learning with control theory and optimization to develop robots that learn models of the physical world, reason about the consequences of their actions, and adapt to unfamiliar environments.
+My research aims to advance physical intelligence by combining deep learning with control theory and optimization to develop robots that learn models of the physical world, reason about the consequences of their actions, and adapt to unfamiliar environments. I am particularly interested in the mathematical foundations of sequential decision-making under uncertainty and partial observability.
 
 I study **world action models** for predictive reasoning and control, with a particular interest in how learned representations of physical dynamics can support efficient planning and decision-making under uncertainty. In **agentic robotics**, I focus on integrating deep learning with analytical methods, including geometric and statistical modeling and motion planning, to enable robots to reason, plan, and act autonomously in complex environments. I also investigate how formal methods can improve the safety and reliability of learned policies.
 
