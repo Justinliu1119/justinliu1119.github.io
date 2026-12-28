@@ -13,11 +13,11 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 <h2 class="pl-year">2026</h2>
 <div class="pl-items">
 <article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2612.35942">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</a></p><span class="pl-tag">arXiv 2026</span></div>
-<p class="pl-authors">Anthony Goeckner, <strong>Justin Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
+<p class="pl-authors">Anthony Goeckner, <strong>Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
 <p class="pl-links"><a href="https://arxiv.org/abs/2612.35942">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="goeckner2026qmas" hidden>@misc{goeckner2026qmas,
   title         = {Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications},
-  author        = {Anthony Goeckner and Justin Yao Liu and Zhian Ruan and Alessandro Pinto and Qi Zhu},
+  author        = {Anthony Goeckner and Yao Liu and Zhian Ruan and Alessandro Pinto and Qi Zhu},
   year          = {2026},
   eprint        = {2612.35942},
   archivePrefix = {arXiv},
@@ -39,12 +39,12 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 }</pre>
 </article>
 <article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2510.12985">SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents</a></p><span class="pl-tag is-accepted">NeurIPS 2026</span></div>
-<p class="pl-authors">Simon Sinong Zhan*, Philip Wang*, <strong>Justin Yao Liu*</strong>, Yiyan Peng*, Yiqi Lyu, Zinan Wang, Qineng Wang, Zhian Ruan, Xiangyu Shi, Xinyu Cao, Frank Yang, Zhenyang Ni, Kangrui Wang, Ruohan Zhang, Huajie Shao, Manling Li, Qi Zhu</p>
+<p class="pl-authors">Simon Sinong Zhan*, Philip Wang*, <strong>Yao Liu*</strong>, Yiyan Peng*, Yiqi Lyu, Zinan Wang, Qineng Wang, Zhian Ruan, Xiangyu Shi, Xinyu Cao, Frank Yang, Zhenyang Ni, Kangrui Wang, Ruohan Zhang, Huajie Shao, Manling Li, Qi Zhu</p>
 <p class="pl-venue">Advances in Neural Information Processing Systems (<b>NeurIPS</b>), 2026</p>
 <p class="pl-links"><a href="https://arxiv.org/abs/2510.12985">paper</a><span class="pl-sep">/</span><a href="https://nu-ideas-lab.github.io/SENTINEL/">website</a><span class="pl-sep">/</span><a href="https://github.com/NU-IDEAS-Lab/SENTINEL">code</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="zhan2026sentinel" hidden>@misc{zhan2026sentinel,
   title         = {SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents},
-  author        = {Simon Sinong Zhan and Philip Wang and Yao Liu and Yiyan Peng and Zinan Wang and Qineng Wang and Zhian Ruan and Xiangyu Shi and Xinyu Cao and Frank Yang and Zhenyang Ni and Kangrui Wang and Ruohan Zhang and Huajie Shao and Manling Li and Qi Zhu},
+  author        = {Simon Sinong Zhan and Philip Wang and Yao Liu and Yiyan Peng and Yiqi Lyu and Zinan Wang and Qineng Wang and Zhian Ruan and Xiangyu Shi and Xinyu Cao and Frank Yang and Zhenyang Ni and Kangrui Wang and Ruohan Zhang and Huajie Shao and Manling Li and Qi Zhu},
   year          = {2026},
   eprint        = {2510.12985},
   archivePrefix = {arXiv},
@@ -53,7 +53,7 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 }</pre>
 </article>
 <article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2603.27422">Predictive Modeling in AUV Navigation: A Perspective from Kalman Filtering</a></p><span class="pl-tag">arXiv 2026</span></div>
-<p class="pl-authors">Zizhan Tang*, <strong>Yao Liu*</strong>, Jiexi Liu</p>
+<p class="pl-authors">Zizhan Tang*, <strong>Yao Liu*</strong>, Jessica Liu</p>
 <p class="pl-links"><a href="https://arxiv.org/abs/2603.27422">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="tang2026auv" hidden>@misc{tang2026auv,
   title         = {Predictive Modeling in AUV Navigation: A Perspective from Kalman Filtering},
@@ -65,8 +65,9 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
   url           = {https://arxiv.org/abs/2603.27422}
 }</pre>
 </article>
-<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p><span class="pl-tag">SSRN 2026</span></div>
+<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p><span class="pl-tag">Submitted</span></div>
 <p class="pl-authors">Guangyuan Yuan, Jiawen Yang, <strong>Yao Liu</strong>, Caihua Chen, Yang Zhan, Yinyu Ye</p>
+<p class="pl-venue">Submitted to <i>Operations Research</i>; available on SSRN.</p>
 <p class="pl-links"><a href="https://ssrn.com/abstract=7724299">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="yuan2026onlinead" hidden>@misc{yuan2026onlinead,
   title         = {The Online Arrow--Debreu Model: Minimax-Optimal Price Learning via Per-Arrival T{\^a}tonnement---and Beyond},
@@ -81,7 +82,7 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 <section class="pl-group">
 <h2 class="pl-year">2025</h2>
 <div class="pl-items">
-<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2511.17915">DISPATCH: Decentralized Informed Spatial Planning and Assignment of Tasks for Cooperative Heterogeneous Agents</a></p><span class="pl-tag">arXiv 2025</span></div>
+<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2511.17915">DISPATCH – Decentralized Informed Spatial Planning and Assignment of Tasks for Cooperative Heterogeneous Agents</a></p><span class="pl-tag">arXiv 2025</span></div>
 <p class="pl-authors"><strong>Yao Liu</strong>, Sampad Mohanty, Elizabeth Ondula, Bhaskar Krishnamachari</p>
 <p class="pl-links"><a href="https://arxiv.org/abs/2511.17915">paper</a><span class="pl-sep">/</span><a href="https://justinliu1119.github.io/DISPATCH/">website</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="liu2026dispatch" hidden>@misc{liu2026dispatch,
@@ -94,8 +95,8 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
   url           = {https://arxiv.org/abs/2511.17915}
 }</pre>
 </article>
-<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://dl.acm.org/doi/10.1145/3716368.3735230">An Efficient Distributed Inference Framework for IoT Systems with Byzantine Fault Detection</a></p><span class="pl-tag is-accepted">GLSVLSI 2025</span></div>
-<p class="pl-authors">Xuan Zhou, U. Muhan, <strong>Yao Liu</strong>, Peter Beerel</p>
+<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://dl.acm.org/doi/10.1145/3716368.3735230">An Efficient Distributed Machine Learning Inference Framework with Byzantine Fault Detection</a></p><span class="pl-tag is-accepted">GLSVLSI 2025</span></div>
+<p class="pl-authors">Xuan Zhou, Utkarsh Mohan, <strong>Yao Liu</strong>, Peter Beerel</p>
 <p class="pl-venue">Great Lakes Symposium on VLSI (<b>GLSVLSI</b>), 2025</p>
 <p class="pl-links"><a href="https://dl.acm.org/doi/10.1145/3716368.3735230">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="zhou2025distributed" hidden>@inproceedings{zhou2025distributed,
@@ -114,8 +115,8 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 <section class="pl-group">
 <h2 class="pl-year">2024</h2>
 <div class="pl-items">
-<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10768224">Let's Roll: Synthetic Dataset Analysis for Pedestrian Detection Across Different Shutter Types</a></p><span class="pl-tag is-accepted">SiPS 2024</span></div>
-<p class="pl-authors">Yue Hu, G. Datta, K. Beerel, <strong>Yao Liu</strong>, Peter Beerel</p>
+<article class="pl-item"><div class="pl-head"><p class="pl-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10768224">Let's Roll: A Synthetic and Real Dataset for Pedestrian Detection Across Different Shutter Types</a></p><span class="pl-tag is-accepted">SiPS 2024</span></div>
+<p class="pl-authors">Yue Hu, Gourav Datta, Kira Beerel, <strong>Yao Liu</strong>, Peter Beerel</p>
 <p class="pl-venue">IEEE Workshop on Signal Processing Systems (<b>SiPS</b>), 2024</p>
 <p class="pl-links"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10768224">paper</a><span class="pl-sep">/</span><button type="button" class="bib-toggle pl-bib" aria-expanded="false">bibtex</button></p>
 <pre class="bibtex" id="hu2024letsroll" hidden>@inproceedings{hu2024letsroll,
@@ -133,6 +134,9 @@ excerpt: "Papers and manuscripts on multi-agent systems, online decision-making,
 <section class="pl-group">
 <h2 class="pl-year">In progress</h2>
 <div class="pl-items">
+<article class="pl-item"><div class="pl-head"><p class="pl-title">RoboSimStudio: An Open Multi-Physics Framework for Agentic Real2Sim</p><span class="pl-tag">Submitted to RSS 2027</span></div>
+<p class="pl-authors">Kaiyuan Chen, Shuangyu Xie, Uksang Yoo, Y. X. Zhu, M. Shen, J. A. Jeyasingh, <strong>Yao Liu</strong>, K. Hari, A. Zhu, S. Gowda, A. Kourakin, C. Magner, S. Adebola, D. Kim, Eric Heiden, Erwin Coumans, Miles Macklin, Spencer Huang, Ken Goldberg</p>
+</article>
 <article class="pl-item"><div class="pl-head"><p class="pl-title">Visualization of Wildfire Spread and Smoke Using Unreal Engine</p><span class="pl-tag">In preparation</span></div>
 <p class="pl-authors"><strong>Yao Liu</strong>, Bryan Shaddy, Assad Oberai, Peter Beerel</p>
 </article>
