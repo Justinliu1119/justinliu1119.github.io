@@ -3,7 +3,7 @@ layout: single
 title: "Other Projects"
 permalink: /other-projects/
 author_profile: true
-excerpt: "Selected research projects and competition work."
+excerpt: "Selected non-publication projects and competition work."
 ---
 
 <div class="op-list">
@@ -12,15 +12,7 @@ excerpt: "Selected research projects and competition work."
   <a class="op-media" href="{{ '/images/LLM_Fine_Tuning.png' | relative_url }}"><img src="{{ '/images/LLM_Fine_Tuning.png' | relative_url }}" alt="Chatbot Arena Human Preference Prediction"></a>
   <div class="op-body">
     <div class="pl-head"><p class="pl-title">LMSYS Chatbot Arena Human Preference Predictions</p><span class="pl-tag">Kaggle Gold Medal</span></div>
-    <p class="op-text">Developed an LLM preference prediction system using parameter-efficient fine-tuning of Gemma-2-9B and Llama-3.1-8B and weighted ensemble inference, earning a Kaggle gold medal.</p>
-  </div>
-</article>
-
-<article class="op-item">
-  <a class="op-media" href="https://arxiv.org/abs/2603.27422"><img src="{{ '/images/auv_tdoa.svg' | relative_url }}" alt="Multi-buoy TDOA localization diagram"></a>
-  <div class="op-body">
-    <div class="pl-head"><p class="pl-title"><a href="https://arxiv.org/abs/2603.27422">Predictive Modeling for Safe AUV Navigation</a></p><span class="pl-tag">MCM 2024</span></div>
-    <p class="op-text">Combined multi-buoy TDOA multilateration with Kalman filtering for noise-robust localization and trajectory prediction. Scenario-specific uncertainty propagation models for normal navigation and propulsion failure generate time-varying search regions for recovery operations.</p>
+    <p class="op-text">We trained Gemma-2-9B and Llama-3.1-8B with 4-bit QLoRA to predict human preferences, using AdamW and gradient accumulation to optimize log loss. To improve training efficiency and robustness, we tuned the context length and adopted length-sorted batching. We further improved performance by constructing a validation-weighted ensemble, yielding more stable and accurate preference probabilities.</p>
   </div>
 </article>
 

@@ -80,7 +80,7 @@ I study **world action models** for predictive reasoning and control, with a par
     </video>
   </div>
   <div class="pub-body">
-    <p class="pub-title"><a href="https://arxiv.org/abs/2606.21148">Pose-Agnostic Robotic Functional Grasping via Observation–Action Canonicalization</a></p>
+    <p class="pub-title"><a href="https://arxiv.org/abs/2606.21148">AnyMug: Pose-Agnostic Robotic Functional Grasping via Observation–Action Canonicalization</a></p>
     <p class="pub-authors">Le Qiu, Cole Harrison, Jiankai Sun, <strong>Yao Liu</strong>, Suning Huang, Qianzhong Chen, Yang You, Marco Pavone</p>
     <p class="pub-meta"><span class="pub-venue status">arXiv preprint, 2026</span><span class="sep">|</span><a href="https://arxiv.org/abs/2606.21148">Paper</a><span class="sep">|</span><a href="#qiu2026anymug" class="bib-toggle" aria-expanded="false" aria-controls="qiu2026anymug">BibTeX</a></p>
     <pre class="bibtex" id="qiu2026anymug" hidden>@misc{qiu2026anymug,
@@ -92,7 +92,7 @@ I study **world action models** for predictive reasoning and control, with a par
   primaryClass  = {cs.RO},
   url           = {https://arxiv.org/abs/2606.21148}
 }</pre>
-    <p class="pub-summary">AnyMug learns a pose-agnostic PPO policy by canonicalizing depth observations and 7D end-effector actions in a mug-centric frame. It achieves 93–94% grasping success in simulation and 80% zero-shot success (16/20) on a real Franka Panda across five unseen mugs, versus 65% for motion planning and 15% for diffusion policy.</p>
+    <p class="pub-summary">A single closed-loop policy grasps mugs by the handle across shapes and poses by canonicalizing observations and actions in a mug-centric frame. Trained only in simulation, it transfers zero-shot to a real Franka Panda.</p>
   </div>
 </div>
 
@@ -100,34 +100,25 @@ I study **world action models** for predictive reasoning and control, with a par
   <div class="pub-media fill-frame"><img src="{{ '/images/sentinel_pipeline.png' | relative_url }}" alt="SENTINEL framework overview" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title"><a href="https://arxiv.org/abs/2510.12985">SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents</a></p>
-    <p class="pub-authors">Simon Sinong Zhan*, Philip Wang*, <strong>Yao Liu*</strong>, Yiyan Peng*, Yiqi Lyu, Zinan Wang, Qineng Wang, Zhian Ruan, Xiangyu Shi, Xinyu Cao, Frank Yang, Zhenyang Ni, Kangrui Wang, Ruohan Zhang, Huajie Shao, Manling Li, Qi Zhu</p>
+    <p class="pub-authors">Simon Sinong Zhan*, Philip Wang*, <strong>Justin Yao Liu*</strong>, Yiyan Peng*, Yiqi Lyu, Zinan Wang, Qineng Wang, Zhian Ruan, Xiangyu Shi, Xinyu Cao, Frank Yang, Zhenyang Ni, Kangrui Wang, Ruohan Zhang, Huajie Shao, Manling Li, Qi Zhu</p>
     <p class="pub-meta"><span class="pub-venue">NeurIPS 2026</span><span class="sep">|</span><a href="https://arxiv.org/abs/2510.12985">Paper</a><span class="sep">|</span><a href="https://nu-ideas-lab.github.io/SENTINEL/">Website</a><span class="sep">|</span><a href="https://github.com/NU-IDEAS-Lab/SENTINEL">Code</a><span class="sep">|</span><a href="#zhan2026sentinel" class="bib-toggle" aria-expanded="false" aria-controls="zhan2026sentinel">BibTeX</a></p>
     <pre class="bibtex" id="zhan2026sentinel" hidden>@misc{zhan2026sentinel,
   title         = {SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents},
-  author        = {Simon Sinong Zhan and Philip Wang and Yao Liu and Yiyan Peng and Yiqi Lyu and Zinan Wang and Qineng Wang and Zhian Ruan and Xiangyu Shi and Xinyu Cao and Frank Yang and Zhenyang Ni and Kangrui Wang and Ruohan Zhang and Huajie Shao and Manling Li and Qi Zhu},
+  author        = {Simon Sinong Zhan and Philip Wang and Yao Liu and Yiyan Peng and Zinan Wang and Qineng Wang and Zhian Ruan and Xiangyu Shi and Xinyu Cao and Frank Yang and Zhenyang Ni and Kangrui Wang and Ruohan Zhang and Huajie Shao and Manling Li and Qi Zhu},
   year          = {2026},
   eprint        = {2510.12985},
   archivePrefix = {arXiv},
   primaryClass  = {cs.AI},
   url           = {https://arxiv.org/abs/2510.12985}
 }</pre>
-    <p class="pub-summary">A temporal-logic framework verifies embodied LLM agents at the semantic, plan, and trajectory levels, and VLM agents at the trajectory level, in VirtualHome and AI2-THOR. Computation-tree checking reduces verification time by 95% over per-trajectory LTL at 100 trajectories; verifier feedback improves safe task completion by 14.6 percentage points versus 8.5 for an LLM judge.</p>
-  </div>
-</div>
-
-<div class="pub" style="grid-template-columns: minmax(0, 1fr);">
-  <div class="pub-body">
-    <p class="pub-title">RoboSimStudio: An Open Multi-Physics Framework for Agentic Real2Sim</p>
-    <p class="pub-authors">Kaiyuan Chen, Shuangyu Xie, Uksang Yoo, Y. X. Zhu, M. Shen, J. A. Jeyasingh, <strong>Yao Liu</strong>, K. Hari, A. Zhu, S. Gowda, A. Kourakin, C. Magner, S. Adebola, D. Kim, Eric Heiden, Erwin Coumans, Miles Macklin, Spencer Huang, Ken Goldberg</p>
-    <p class="pub-meta"><span class="pub-venue status">Submitted to RSS 2027</span></p>
-    <p class="pub-summary">An agentic simulation and evaluation pipeline integrates LLM-based coding agents with the Newton multi-physics engine for contact-rich robotic manipulation. Comparative benchmarks assess visual and geometric fidelity, physical parameter accuracy, and held-out interaction consistency.</p>
+    <p class="pub-summary">A temporal-logic framework for evaluating embodied LLM agents at the semantic, plan, and trajectory levels, detecting safety violations with interpretable counterexamples in VirtualHome and AI2-THOR.</p>
   </div>
 </div>
 
 <div class="pub" data-href="https://arxiv.org/abs/2511.17915">
   <div class="pub-media"><img src="{{ '/images/dispatch_setting.png' | relative_url }}" alt="DISPATCH problem setting: robots, task stations, and skill compatibility" loading="lazy"></div>
   <div class="pub-body">
-    <p class="pub-title"><a href="https://arxiv.org/abs/2511.17915">DISPATCH – Decentralized Informed Spatial Planning and Assignment of Tasks for Cooperative Heterogeneous Agents</a></p>
+    <p class="pub-title"><a href="https://arxiv.org/abs/2511.17915">DISPATCH: Decentralized Informed Spatial Planning and Assignment of Tasks for Cooperative Heterogeneous Agents</a></p>
     <p class="pub-authors"><strong>Yao Liu</strong>, Sampad Mohanty, Elizabeth Ondula, Bhaskar Krishnamachari</p>
     <p class="pub-meta"><span class="pub-venue status">arXiv preprint, 2025</span><span class="sep">|</span><a href="https://arxiv.org/abs/2511.17915">Paper</a><span class="sep">|</span><a href="https://justinliu1119.github.io/DISPATCH/">Website</a><span class="sep">|</span><a href="#liu2026dispatch" class="bib-toggle" aria-expanded="false" aria-controls="liu2026dispatch">BibTeX</a></p>
     <pre class="bibtex" id="liu2026dispatch" hidden>@misc{liu2026dispatch,
@@ -139,7 +130,7 @@ I study **world action models** for predictive reasoning and control, with a par
   primaryClass  = {cs.MA},
   url           = {https://arxiv.org/abs/2511.17915}
 }</pre>
-    <p class="pub-summary">An Eisenberg–Gale-guided MARL framework uses attention-based GNN message passing for heterogeneous agents under partial observability, including sequentially discovered tasks. It matches a centralized EG oracle’s Jain fairness within 0.02 for teams of 3–15 and reduces completion time by 24% versus a spread-reward ablation with seven agents.</p>
+    <p class="pub-summary">Decentralized policies for fair and efficient task assignment among heterogeneous agents under partial observability, learned toward Eisenberg–Gale equilibrium allocations with attention-based GNN message passing.</p>
   </div>
 </div>
 
@@ -147,18 +138,18 @@ I study **world action models** for predictive reasoning and control, with a par
   <div class="pub-media fill-frame"><img src="{{ '/images/qma_fig2_patrol.png' | relative_url }}" alt="Figure 2 from the paper: visibility in the multi-robot patrolling scenario, with one agent seeing its own surroundings directly and a teammate's area through communication" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title"><a href="https://arxiv.org/abs/2612.35942">Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</a></p>
-    <p class="pub-authors">Anthony Goeckner, <strong>Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
+    <p class="pub-authors">Anthony Goeckner, <strong>Justin Yao Liu</strong>, Zhian Ruan, Alessandro Pinto, Qi Zhu</p>
     <p class="pub-meta"><span class="pub-venue status">arXiv preprint, 2026</span><span class="sep">|</span><a href="https://arxiv.org/abs/2612.35942">Paper</a><span class="sep">|</span><a href="#goeckner2026qmas" class="bib-toggle" aria-expanded="false" aria-controls="goeckner2026qmas">BibTeX</a></p>
     <pre class="bibtex" id="goeckner2026qmas" hidden>@misc{goeckner2026qmas,
   title         = {Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications},
-  author        = {Anthony Goeckner and Yao Liu and Zhian Ruan and Alessandro Pinto and Qi Zhu},
+  author        = {Anthony Goeckner and Justin Yao Liu and Zhian Ruan and Alessandro Pinto and Qi Zhu},
   year          = {2026},
   eprint        = {2612.35942},
   archivePrefix = {arXiv},
   primaryClass  = {cs.MA},
   url           = {https://arxiv.org/abs/2612.35942}
 }</pre>
-    <p class="pub-summary">A conditional diffusion world model infers global state from sparse local observations and received messages; ensemble uncertainty guides decentralized communication requests. In multi-robot patrolling, QMAS matches or outperforms MAGEC in average patrolling idleness with fewer than 50 requests per episode versus about 600.</p>
+    <p class="pub-summary">Diffusion world models and ensemble uncertainty guide selective communication among robots. In multi-robot patrolling, the approach matches or exceeds MAGEC performance with fewer than 50 requests per episode versus about 600 for MAGEC.</p>
   </div>
 </div>
 
@@ -167,7 +158,7 @@ I study **world action models** for predictive reasoning and control, with a par
   <div class="pub-body">
     <p class="pub-title"><a href="https://ssrn.com/abstract=7724299">The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</a></p>
     <p class="pub-authors">Guangyuan Yuan, Jiawen Yang, <strong>Yao Liu</strong>, Caihua Chen, Yang Zhan, Yinyu Ye</p>
-    <p class="pub-meta"><span class="pub-venue status">Submitted to Operations Research · SSRN</span><span class="sep">|</span><a href="https://ssrn.com/abstract=7724299">Paper</a><span class="sep">|</span><a href="#yuan2026onlinead" class="bib-toggle" aria-expanded="false" aria-controls="yuan2026onlinead">BibTeX</a></p>
+    <p class="pub-meta"><span class="pub-venue status">SSRN preprint, 2026</span><span class="sep">|</span><a href="https://ssrn.com/abstract=7724299">Paper</a><span class="sep">|</span><a href="#yuan2026onlinead" class="bib-toggle" aria-expanded="false" aria-controls="yuan2026onlinead">BibTeX</a></p>
     <pre class="bibtex" id="yuan2026onlinead" hidden>@misc{yuan2026onlinead,
   title         = {The Online Arrow--Debreu Model: Minimax-Optimal Price Learning via Per-Arrival T{\^a}tonnement---and Beyond},
   author        = {Guangyuan Yuan and Jiawen Yang and Yao Liu and Caihua Chen and Yang Zhan and Yinyu Ye},
@@ -175,7 +166,7 @@ I study **world action models** for predictive reasoning and control, with a par
   howpublished  = {SSRN preprint},
   url           = {https://ssrn.com/abstract=7724299}
 }</pre>
-    <p class="pub-summary">Per-Arrival Tâtonnement attains minimax-optimal Θ(1/√<i>T</i>) expected price error in the online Arrow–Debreu model. For finite-support user distributions under complete observation and a known horizon, an inventory-feedback variant achieves <i>O</i>(log <i>T</i>) regret and constraint violation.</p>
+    <p class="pub-summary">Per-Arrival Tâtonnement learns equilibrium prices in online exchange markets from realized trades at the minimax-optimal Θ(1/√<i>T</i>) rate. Inventory feedback achieves <i>O</i>(log <i>T</i>) regret and constraint violation.</p>
   </div>
 </div>
 
@@ -183,7 +174,7 @@ I study **world action models** for predictive reasoning and control, with a par
   <div class="pub-media"><img src="{{ '/images/distributed_paper_figs.png' | relative_url }}" alt="Figures 1 and 2 from the paper: secure distributed inference and dual redundancy" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3716368.3735230">An Efficient Distributed Machine Learning Inference Framework with Byzantine Fault Detection</a></p>
-    <p class="pub-authors">Xuan Zhou, Utkarsh Mohan, <strong>Yao Liu</strong>, Peter Beerel</p>
+    <p class="pub-authors">Xuan Zhou, U. Muhan, <strong>Yao Liu</strong>, Peter Beerel</p>
     <p class="pub-meta"><span class="pub-venue">GLSVLSI 2025</span><span class="sep">|</span><a href="https://dl.acm.org/doi/10.1145/3716368.3735230">Paper</a><span class="sep">|</span><a href="#zhou2025distributed" class="bib-toggle" aria-expanded="false" aria-controls="zhou2025distributed">BibTeX</a></p>
     <pre class="bibtex" id="zhou2025distributed" hidden>@inproceedings{zhou2025distributed,
   title     = {An Efficient Distributed Machine Learning Inference Framework with Byzantine Fault Detection},
@@ -195,7 +186,7 @@ I study **world action models** for predictive reasoning and control, with a par
   year      = {2025},
   doi       = {10.1145/3716368.3735230}
 }</pre>
-    <p class="pub-summary">A partial-redundancy framework detects Byzantine faults in secure distributed ML inference using random scheduling. At 5% redundancy with four of eight devices compromised, it detects attacks in 34.5 inferences on average across 1,000 simulation trials.</p>
+    <p class="pub-summary">Random redundant activations detect Byzantine faults in distributed LLM inference. On GPT-2 Small, all four compromised devices out of eight are identified in 39.42 inferences on average with 10% overhead.</p>
   </div>
 </div>
 
@@ -203,7 +194,7 @@ I study **world action models** for predictive reasoning and control, with a par
   <div class="pub-media fill-frame"><img src="{{ '/images/letsroll_figs45_tight.png' | relative_url }}" alt="Figures 4 and 5 from the paper: detection experiment pipeline and example predictions on real scenes" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10768224">Let's Roll: A Synthetic and Real Dataset for Pedestrian Detection Across Different Shutter Types</a></p>
-    <p class="pub-authors">Yue Hu, Gourav Datta, Kira Beerel, <strong>Yao Liu</strong>, Peter Beerel</p>
+    <p class="pub-authors">Yue Hu, G. Datta, K. Beerel, <strong>Yao Liu</strong>, Peter Beerel</p>
     <p class="pub-meta"><span class="pub-venue">IEEE SiPS 2024</span><span class="sep">|</span><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10768224">Paper</a><span class="sep">|</span><a href="#hu2024letsroll" class="bib-toggle" aria-expanded="false" aria-controls="hu2024letsroll">BibTeX</a></p>
     <pre class="bibtex" id="hu2024letsroll" hidden>@inproceedings{hu2024letsroll,
   title     = {Let's Roll: A Synthetic and Real Dataset for Pedestrian Detection Across Different Shutter Types},
@@ -222,7 +213,7 @@ I study **world action models** for predictive reasoning and control, with a par
   <div class="pub-media"><img src="{{ '/images/auv_tdoa.svg' | relative_url }}" alt="TDOA localization: an AUV emits acoustic signals received by reference receiver s0 and receivers s1 to s4" loading="lazy"></div>
   <div class="pub-body">
     <p class="pub-title"><a href="https://arxiv.org/abs/2603.27422">Predictive Modeling in AUV Navigation: A Perspective from Kalman Filtering</a></p>
-    <p class="pub-authors">Zizhan Tang*, <strong>Yao Liu*</strong>, Jessica Liu</p>
+    <p class="pub-authors">Zizhan Tang*, <strong>Yao Liu*</strong>, Jiexi Liu</p>
     <p class="pub-meta"><span class="pub-venue status">arXiv preprint, 2026</span><span class="sep">|</span><a href="https://arxiv.org/abs/2603.27422">Paper</a><span class="sep">|</span><a href="#tang2026auv" class="bib-toggle" aria-expanded="false" aria-controls="tang2026auv">BibTeX</a></p>
     <pre class="bibtex" id="tang2026auv" hidden>@misc{tang2026auv,
   title         = {Predictive Modeling in AUV Navigation: A Perspective from Kalman Filtering},
@@ -233,7 +224,7 @@ I study **world action models** for predictive reasoning and control, with a par
   primaryClass  = {cs.RO},
   url           = {https://arxiv.org/abs/2603.27422}
 }</pre>
-    <p class="pub-summary">Multi-buoy TDOA multilateration and Kalman filtering enable noise-robust AUV localization and trajectory prediction. Scenario-specific uncertainty propagation for normal navigation and propulsion failure generates time-varying search regions for recovery operations.</p>
+    <p class="pub-summary">Multi-buoy TDoA measurements are fused with an adaptively tuned Kalman filter to track a submersible through communication loss. Filtered tracks yield a search heatmap, with meter-level accuracy in simulation.</p>
   </div>
 </div>
 
